@@ -1,5 +1,5 @@
 // App.jsx — Routing configuration
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import { FinanceProvider } from './context/FinanceContext';
@@ -13,7 +13,7 @@ import Analytics from './pages/Analytics';
 export default function App() {
   return (
     <FinanceProvider>
-      <BrowserRouter>
+      <HashRouter>
         <Layout>
           <Routes>
             <Route path="/" element={<Navigate to="/dashboard" replace />} />
@@ -36,7 +36,7 @@ export default function App() {
           pauseOnHover
           theme="dark"
         />
-      </BrowserRouter>
+      </HashRouter>
     </FinanceProvider>
   );
 }
